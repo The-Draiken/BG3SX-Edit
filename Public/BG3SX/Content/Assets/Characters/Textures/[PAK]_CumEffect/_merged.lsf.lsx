@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="9" build="0" lslib_meta="v1,bswap_guids,lsf_adjacency" />
+	<region id="TextureBank">
+		<node id="TextureBank">
+			<children>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="2048" />
+					<attribute id="ID" type="FixedString" value="c6aa5590-f9ff-47ab-bfdc-280799097afc" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_DirtMask_MSKA" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Shared/BG3SX_Cum_DirtMask_MSKA.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_DirtMask_MSKA" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="2048" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="4096" />
+					<attribute id="ID" type="FixedString" value="89a29085-b224-49f9-9fbb-8c19e8c6865a" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_Normal_Dirt_Body_MSK" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Normal/BG3SX_Cum_Normal_Dirt_Body_MSK.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_Normal_Dirt_Body_MSK" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="4096" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="2048" />
+					<attribute id="ID" type="FixedString" value="dce6eef2-f938-4b34-8a85-90c722fed794" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_Normal_Dirt_Head_MSKA" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Normal/BG3SX_Cum_Normal_Dirt_Head_MSKA.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_Normal_Dirt_Head_MSKA" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="2048" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="2048" />
+					<attribute id="ID" type="FixedString" value="43d26fff-7008-48b2-85a9-e3748e53122d" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_Normal_Sweat_MSK" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Normal/BG3SX_Cum_Normal_Sweat_MSK.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_Normal_Sweat_MSK" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="2048" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="2048" />
+					<attribute id="ID" type="FixedString" value="4d372dce-cb6d-4432-b102-d5d89db56cea" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_Normal_Body_Sweat_MSK" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Normal/BG3SX_Cum_Normal_Body_Sweat_MSK.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_Normal_Body_Sweat_MSK" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="2048" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="4096" />
+					<attribute id="ID" type="FixedString" value="bf87af3d-97de-4cc9-a829-eaf6b6fc56e6" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_Drenched_Dirt_Body_MSK" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Drenched/BG3SX_Cum_Drenched_Dirt_Body_MSK.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_Drenched_Dirt_Body_MSK" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="4096" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="2048" />
+					<attribute id="ID" type="FixedString" value="9c5df0ee-e65d-400a-9527-53a3a95c2fbc" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_Drenched_Dirt_Head_MSKA" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Drenched/BG3SX_Cum_Drenched_Dirt_Head_MSKA.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_Drenched_Dirt_Head_MSKA" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="2048" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="2048" />
+					<attribute id="ID" type="FixedString" value="d1bd63fa-2126-4fb6-9b1a-1e2a851294fd" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_Drenched_Sweat_MSK" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Drenched/BG3SX_Cum_Drenched_Sweat_MSK.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_Drenched_Sweat_MSK" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="2048" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int32" value="1" />
+					<attribute id="Height" type="int32" value="2048" />
+					<attribute id="ID" type="FixedString" value="167ba827-db43-4fd1-92a1-4842801c5cd4" />
+					<attribute id="Name" type="LSString" value="BG3SX_Cum_Drenched_Body_Sweat_MSK" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/BG3SX/Assets/Textures/CumEffect/Drenched/BG3SX_Cum_Drenched_Body_Sweat_MSK.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="BG3SX_Cum_Drenched_Body_Sweat_MSK" />
+					<attribute id="Type" type="int32" value="1" />
+					<attribute id="Width" type="int32" value="2048" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209008" />
+				</node>
+			</children>
+		</node>
+	</region>
+	<region id="MaterialBank">
+		<node id="MaterialBank" />
+	</region>
+</save>

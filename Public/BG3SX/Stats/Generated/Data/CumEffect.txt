@@ -1,0 +1,56 @@
+// Cum effect after scenes - see Server/Classes/CumEffect.lua.
+// Visuals come from CumFace / CumFace Drenched by Sindae (used with permission).
+// These statuses only raise the character's own dirt and sweat amount. The cum look
+// itself comes from textures that Client/CumEffect.lua swaps onto that one character,
+// so nobody else's dirt, sweat or blood changes. Keep the amounts in sync with
+// DIRT_AMOUNT / SWEAT_AMOUNT in Server/Classes/CumEffect.lua.
+
+new entry "BG3SX_CUM_NORMAL"
+type "StatusData"
+data "StatusType" "BOOST"
+data "DisplayName" "he053000dgc308g4a98ga416g4120c776a0a5;1"
+data "Description" "h97bcf54bg2c16g4e6fg9ff4g98d984e54c7b;1"
+data "Icon" "Status_Wet"
+data "StackId" "BG3SX_CUM"
+data "StackType" "Overwrite"
+data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;IgnoreResting"
+data "SplatterDirtAmount" "0.8"
+data "SplatterSweatAmount" "1"
+
+new entry "BG3SX_CUM_DRENCHED"
+type "StatusData"
+data "StatusType" "BOOST"
+data "DisplayName" "hfaa89454g4f3ag49bag9567g8a31fa78afa6;1"
+data "Description" "h97bcf54bg2c16g4e6fg9ff4g98d984e54c7b;1"
+data "Icon" "Status_Wet"
+data "StackId" "BG3SX_CUM"
+data "StackType" "Overwrite"
+data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;IgnoreResting"
+data "SplatterDirtAmount" "0.8"
+data "SplatterSweatAmount" "1"
+
+// The towel: a reusable item (Consume = False in its root template) that casts this spell.
+new entry "BG3SX_CumTowel_Wipe"
+type "SpellData"
+data "SpellType" "Target"
+data "AIFlags" "CanNotUse"
+data "SpellProperties" "RemoveStatus(BG3SX_CUM_NORMAL);RemoveStatus(BG3SX_CUM_DRENCHED)"
+data "TargetRadius" "9"
+data "TargetConditions" "Character()"
+data "Icon" "Item_LOOT_Bathroom_Towel_A"
+data "DisplayName" "hba3a033dgc387g4977g9ba4g122c565bf363;1"
+data "Description" "h00b730f2g2b82g4b15g86feg5b3f19de9ecb;1"
+data "UseCosts" ""
+data "VerbalIntent" "Utility"
+data "SpellFlags" "IgnoreVisionBlock;Stealth;IgnoreSilence;AllowMoveAndCast;UnavailableInDialogs"
+data "CastTextEvent" "Cast"
+data "SpellAnimation" "554a18f7-952e-494a-b301-7702a85d4bc9,,;,,;3e441d3f-11f9-432d-877c-c0ba4d92c74a,,;8b7ae969-2a04-4720-9685-3bde54c18ffe,,;22dfbbf4-f417-4c84-b39e-2039315961e6,,;,,;5bfbe9f9-4fc3-4f26-b112-43d404db6a89,,;,,;,,"
+data "HitAnimationType" "MagicalNonDamage"
+
+new entry "BG3SX_CumTowel"
+type "Object"
+using "_Potion"
+data "RootTemplate" "51e539e3-1c2f-4550-a443-126791f1676b"
+data "ValueLevel" "1"
+data "Rarity" "Uncommon"
+data "Weight" "0.1"

@@ -1,0 +1,1480 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="328" />
+  <region id="lsf">
+    <node id="root">
+      <children>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="9c61a74a-20df-4119-89c5-d996956b6c66" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="02e09af7-eb15-4e40-99f6-4575b4b7defd" />
+					<attribute id="VisualResource" type="guid" value="274508c8-30ee-43f4-964f-6a264fae13c2" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="9c61a74a-20df-4119-89c5-d996956b6c66" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="34016c0c-36d3-4696-9c28-9398936a3c1a" />
+					<attribute id="VisualResource" type="guid" value="0a271d44-cddf-47de-8b02-2edf8753b3f3" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0ab2874d-cfdc-405e-8a97-d37bfbb23c52" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="c1d4ead2-7e4c-4b52-a42e-e3c0f60dd913" />
+					<attribute id="VisualResource" type="guid" value="d20a9468-2a47-48c5-b9d9-c65d34442115" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0ab2874d-cfdc-405e-8a97-d37bfbb23c52" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="661a538b-c01b-4ba4-a01c-5ac5fd5b4e70" />
+					<attribute id="VisualResource" type="guid" value="58327c1b-250d-4257-a4eb-df5d483f03eb" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0ab2874d-cfdc-405e-8a97-d37bfbb23c52" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="428cbaa8-3546-4789-bc15-6cb4d62f2d63" />
+					<attribute id="VisualResource" type="guid" value="5cefcbb0-66d5-4847-b02a-8ac792319f57" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0ab2874d-cfdc-405e-8a97-d37bfbb23c52" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="cf220afd-496e-401c-8dab-f5716f3a49f0" />
+					<attribute id="VisualResource" type="guid" value="ab93d695-a60a-40e0-a765-2d93cd194e63" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="38e7bb58-27fa-48be-97dc-8ee5625a385d" />
+					<attribute id="VisualResource" type="guid" value="6083b52b-db30-48f0-8246-268e27810613" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="d685f0b9-54b0-4aa2-a1c9-07de00cc2808" />
+					<attribute id="VisualResource" type="guid" value="6083b52b-db30-48f0-8246-268e27810613" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="d8172b73-6d5f-43d7-8423-7e3b130e0527" />
+					<attribute id="VisualResource" type="guid" value="f0b47c1c-cb52-44b4-aae5-5c65622948ce" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="6f923f44-2e89-41e4-8ccb-13890cdb6db4" />
+					<attribute id="VisualResource" type="guid" value="f0b47c1c-cb52-44b4-aae5-5c65622948ce" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="4bd0c847-a2b9-49fb-b7cd-b439cb22a3c1" />
+					<attribute id="VisualResource" type="guid" value="947dbb2e-ba7e-4b24-a359-772a19770df6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="505b9a2a-f673-475b-823e-dd09fd334a8d" />
+					<attribute id="VisualResource" type="guid" value="947dbb2e-ba7e-4b24-a359-772a19770df6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="df9a5499-504a-4822-90bf-40e46d1a058d" />
+					<attribute id="VisualResource" type="guid" value="dd51a3b8-0f0b-42ef-a3fa-f5909f25572f" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="f8715972-6e0f-46bf-ac3b-ee6e5d4b0c0a" />
+					<attribute id="VisualResource" type="guid" value="dd51a3b8-0f0b-42ef-a3fa-f5909f25572f" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="8d80cf10-2b4c-4be2-8a3c-2c64c2a09546" />
+					<attribute id="VisualResource" type="guid" value="61a5f54e-238e-48eb-ba86-72642972c6c7" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="bb8f199e-6d7f-4db8-938d-0be9e375fda7" />
+					<attribute id="VisualResource" type="guid" value="225b5184-bc78-412b-8f0b-30bd7624311f" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="afddee7a-7178-449b-a297-933ff5e8a236" />
+					<attribute id="VisualResource" type="guid" value="0ec5d550-afe5-4f8f-ab36-f1282c7529e1" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="984b242e-2413-4b12-9cc8-848303dda089" />
+					<attribute id="VisualResource" type="guid" value="0718f8d8-3ec3-465b-b528-b4fed59e7b87" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="63203eda-c550-47f5-8d4a-52455f50a860" />
+					<attribute id="VisualResource" type="guid" value="27048a8c-25d1-4f5b-a247-1d8442dd1c53" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="c2d870c4-4ddf-43e1-8a57-914120c85985" />
+					<attribute id="VisualResource" type="guid" value="17463836-9501-49c5-9377-98a417fbe967" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="83c2b026-6314-4a58-88f2-318f4e82d954" />
+					<attribute id="VisualResource" type="guid" value="d2ab77ca-63ec-4b75-a72a-417ac98fecd6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="ce451147-0023-4cee-b526-080a8b94c01b" />
+					<attribute id="VisualResource" type="guid" value="32775b67-220b-4872-b73e-eb5453c69f12" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="d4a4cd06-5a26-4933-856c-ced1c789b170" />
+					<attribute id="VisualResource" type="guid" value="03567bfe-6b27-4138-8a8c-5f3f922759e5" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="4937ebec-ce4e-4500-b6e0-46c8be705f74" />
+					<attribute id="VisualResource" type="guid" value="600f5737-3420-4cea-bfac-ec5243851ab3" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="138e251e-3576-4cef-b076-7d22313ba1a7" />
+					<attribute id="VisualResource" type="guid" value="7811d53b-b997-4889-bca5-7c501c2d6a4d" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="0365f7f4-0143-4683-a0b0-e5bdf27b65d0" />
+					<attribute id="VisualResource" type="guid" value="667ea820-e84c-4410-9a54-89e9a0c79d95" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="de21ebff-cade-40b5-b490-a5e426ca9a0d" />
+					<attribute id="VisualResource" type="guid" value="f59535e7-85a8-4009-be6d-1dcb118686a9" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="64008bde-9f18-4cab-abea-e794edb2324c" />
+					<attribute id="VisualResource" type="guid" value="67f40cbc-7921-464f-ad01-3e4c30a49d6e" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="6344de9d-1bf6-49e9-bd90-c5db11091dbe" />
+					<attribute id="VisualResource" type="guid" value="547b6e81-b1bb-46fc-a7e5-1966dcc41bbd" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="28a52e54-5653-4c01-b713-1f0f1457e778" />
+					<attribute id="VisualResource" type="guid" value="2135e5b4-a64f-4c16-9674-bcbf02158643" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="b50f6bea-ca4a-42d2-9f0f-58855be570df" />
+					<attribute id="VisualResource" type="guid" value="13ff0e60-69b6-444e-8b38-2d34cfff06f3" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="4eac75b6-7271-4b28-aadd-0e322ea5391b" />
+					<attribute id="VisualResource" type="guid" value="13ff0e60-69b6-444e-8b38-2d34cfff06f3" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="af7952b7-9405-49a1-b0f9-5e8864a926b1" />
+					<attribute id="VisualResource" type="guid" value="437a4487-ef4a-4771-b62b-1eff41977ac6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="a9253cba-e3bb-4b74-91b2-50d08c7354f4" />
+					<attribute id="VisualResource" type="guid" value="437a4487-ef4a-4771-b62b-1eff41977ac6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="df64c112-0eb3-4d27-9367-df88959e907f" />
+					<attribute id="VisualResource" type="guid" value="18064e63-f226-4b1a-b76c-7255f82da234" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="c7591733-9a79-4f4a-a775-0bae6f129c5c" />
+					<attribute id="VisualResource" type="guid" value="18064e63-f226-4b1a-b76c-7255f82da234" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="6aae16ff-0cfc-4baf-843f-74bb7bd92b4c" />
+					<attribute id="VisualResource" type="guid" value="5fb024ae-61dc-4bd1-a38b-45246ba9c408" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="0583a5ea-99f3-47a7-bf7b-e0ac8e04a390" />
+					<attribute id="VisualResource" type="guid" value="5fb024ae-61dc-4bd1-a38b-45246ba9c408" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="beb19008-1fee-4abb-a15d-5c89247e751a" />
+					<attribute id="VisualResource" type="guid" value="58607abf-b2c0-460b-9ec8-2af178b9d263" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="83b2f999-5e8e-49d9-a42c-191eac5e3e89" />
+					<attribute id="VisualResource" type="guid" value="58607abf-b2c0-460b-9ec8-2af178b9d263" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="8d84422a-a9a6-4801-96c4-f7d94ac6ff01" />
+					<attribute id="VisualResource" type="guid" value="7bd9c112-8507-4d6a-a36a-7c62350dc73d" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="8b164b83-f3b7-44df-99d4-f375c181aa6c" />
+					<attribute id="VisualResource" type="guid" value="7bd9c112-8507-4d6a-a36a-7c62350dc73d" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="77880485-52d7-4c7e-a972-e38a9cfc28d7" />
+					<attribute id="VisualResource" type="guid" value="b3e1e3c7-7c75-4945-be0e-454499276b88" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="14ba64b2-fdac-47a9-beac-b408360f2244" />
+					<attribute id="VisualResource" type="guid" value="b3e1e3c7-7c75-4945-be0e-454499276b88" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="ad524dee-b817-4f7c-bd3e-80900bc14240" />
+					<attribute id="VisualResource" type="guid" value="f6ec1a50-4b10-4d93-b17d-b3593ab2762e" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="9bf57322-616d-43b7-a9e9-8393fe9bd12f" />
+					<attribute id="VisualResource" type="guid" value="f6ec1a50-4b10-4d93-b17d-b3593ab2762e" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="b4a9b624-f2e0-4382-bb09-0388a97f2366" />
+					<attribute id="VisualResource" type="guid" value="5befe221-41b2-4db5-a816-a68516e455e9" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="fd4c161a-c267-4b67-86f8-014532f55e56" />
+					<attribute id="VisualResource" type="guid" value="c17513df-8093-41f8-9f05-f6f3e0bb6dfb" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="c92b5626-bdbf-4498-8759-6404b223191d" />
+					<attribute id="VisualResource" type="guid" value="d1427cf9-470f-4199-bdf2-f9efbb75cbb9" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="306fb48f-9563-4161-a4aa-018a2b1011ac" />
+					<attribute id="VisualResource" type="guid" value="26dcfea5-3a3d-4f0b-820e-94bcd98f0f1c" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="8ebab11f-e8d9-42d3-a110-2dcaf4bbef3c" />
+					<attribute id="VisualResource" type="guid" value="cded95c0-30c6-4412-a528-26932fa9516b" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="59e10a67-97ec-4039-a2a8-612d3c8ea24a" />
+					<attribute id="VisualResource" type="guid" value="99186a62-f8c4-4a5c-9f08-2525c128f18b" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h1e7bdab3f693cf4afafb4fcfabddbd240ee2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="2e3ad1fa-2881-4bc9-8c7a-56f47d83be16" />
+					<attribute id="VisualResource" type="guid" value="95a6bb67-e057-4b89-9e12-c7bbaf094abc" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="79ee1372-4d86-52a2-b573-b8a011bd9d07" />
+					<attribute id="VisualResource" type="guid" value="0402a4cc-66ed-5551-b8bc-36022d629ece" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="7919f930-701a-59ac-a6e7-a4869a7f21d4" />
+					<attribute id="VisualResource" type="guid" value="5c8f31a7-9b09-5048-8697-5c33871aa815" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="731b4f1d-5305-5171-9c03-901d76136f92" />
+					<attribute id="VisualResource" type="guid" value="83f5f355-c951-52ba-b82d-758561e0a652" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="a2efdffb-79bf-5213-8a23-b0728b5c272d" />
+					<attribute id="VisualResource" type="guid" value="84baef8d-fa7e-5769-bf26-a4508725337d" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="2530af1b-1049-53c3-a960-e6a2c5d729a8" />
+					<attribute id="VisualResource" type="guid" value="458267dd-7ecd-5dc2-b493-50fb82bc85f4" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="251c0c5a-faab-56a7-a4ce-a2df36e14320" />
+					<attribute id="VisualResource" type="guid" value="07ea9087-713e-5d4e-9c07-795bbff22041" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="b1dfd07c-ba0c-5333-817f-5b3b4349f92e" />
+					<attribute id="VisualResource" type="guid" value="63c028f1-3a0e-5538-aa95-1825ce4ad0ec" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="6e65938b-7a22-5a51-b5c1-b85323f8e6ea" />
+					<attribute id="VisualResource" type="guid" value="9b1ad34c-2de8-586a-9116-4121d252ca61" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="f6be09ac-d628-5721-82c0-c6cc81579982" />
+					<attribute id="VisualResource" type="guid" value="8ca36c6f-e4fa-5767-b7ad-0c28b67109cf" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="9d563b3f-cc86-51c3-b3b2-a0f0d22cb90b" />
+					<attribute id="VisualResource" type="guid" value="9ac6c9e9-01c7-57c0-af49-e8af735a5f07" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="8a21882d-2c03-5154-a4b5-35c6e05bde98" />
+					<attribute id="VisualResource" type="guid" value="85ef423f-1bd9-5ede-87ca-915c39dc41f2" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="b34a35d0-e5af-5c13-9175-af534685b346" />
+					<attribute id="VisualResource" type="guid" value="cc01142d-e31d-542f-8f70-fd7eb29db636" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="556fda5a-faf8-5fe2-ac71-d8a6386778c4" />
+					<attribute id="VisualResource" type="guid" value="b192d95b-23f1-5ab6-8917-882457ce1bff" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="9e17dcd8-9ff9-5c2d-a5b4-68e106869db2" />
+					<attribute id="VisualResource" type="guid" value="c94194f2-e748-5961-bdd7-f1d70db93ecd" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="9ac6a87d-07fc-5742-8f14-b2037710043c" />
+					<attribute id="VisualResource" type="guid" value="3bd327b8-7cf7-5ee2-92d7-d196cfc6a379" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hf78dc736g27a3g56e4g9820g854feea4098c" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="7786384b-53bd-5367-b023-ac423e4bf078" />
+					<attribute id="VisualResource" type="guid" value="4fc4b4bc-b78a-57a4-9de4-1cc5d7d6e43e" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="e62a1200-28fe-5c68-b08f-402267aaf273" />
+					<attribute id="VisualResource" type="guid" value="236b7e7c-ac6d-5600-81f6-a491ca070994" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="e175e181-3524-5804-893f-459fab88a0f2" />
+					<attribute id="VisualResource" type="guid" value="1b09c855-b91b-5b3f-aca0-3e780db52edc" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="34909297-892f-5cc5-b48d-afea490f43b5" />
+					<attribute id="VisualResource" type="guid" value="b8949f38-138c-5b04-8f97-4099001405c5" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="84b164c5-f6d7-545b-9483-f2ed94ddb40b" />
+					<attribute id="VisualResource" type="guid" value="e3d13b6a-7c80-5289-8177-862bae26230c" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="cdf5e149-ba60-5433-8cf9-6989a103afd8" />
+					<attribute id="VisualResource" type="guid" value="25822fd5-9c4d-5790-a1de-51168bd295bb" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="ddf465a4-0cb8-5625-a415-650444069a54" />
+					<attribute id="VisualResource" type="guid" value="a7f9a291-60d4-5fc3-8ceb-88a7f67aa939" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="dff26602-407a-54d5-a814-a14ef256da45" />
+					<attribute id="VisualResource" type="guid" value="6977fe6b-b0d8-572c-8500-e3c6c41b4723" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="e378c8df-aa24-5773-9bd8-6bf7e3726122" />
+					<attribute id="VisualResource" type="guid" value="193c33c6-af22-541c-bbc1-cd0f5e6f7cb6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hf78dc736g27a3g56e4g9820g854feea4098c" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="fa53b75b-e538-5b7a-ac2a-65fc030e824b" />
+					<attribute id="VisualResource" type="guid" value="44d0dbbc-843c-5e87-a90d-fd3cf1251c29" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="a80c0065-9beb-5d8b-aa5c-5556e5036b99" />
+					<attribute id="VisualResource" type="guid" value="a2b0b507-4e09-52d5-a6b8-846d6054524d" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="d5f0eacf-c7ac-5cf2-8345-114482a35104" />
+					<attribute id="VisualResource" type="guid" value="bc518ed3-80d8-55c2-8b80-868513f4bc28" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="d79b3226-83e6-502f-920b-4c21e31d6ad2" />
+					<attribute id="VisualResource" type="guid" value="72db6423-7d29-56e4-8ba0-f8c527c4ffc6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="9d37547b-9a84-53a4-84bc-0f682b8ede3a" />
+					<attribute id="VisualResource" type="guid" value="27994649-ec2b-5e63-ad21-051bb6273a8f" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hf78dc736g27a3g56e4g9820g854feea4098c" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="1515296d-444f-5a73-bb1e-40f1e0241f88" />
+					<attribute id="VisualResource" type="guid" value="8d07dcff-404c-5ba1-bc8d-ebb35e76f559" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="b51c8bee-f58d-5296-9c21-48e1a5d400a7" />
+					<attribute id="VisualResource" type="guid" value="8100d637-c560-5dcc-a65b-3de6c937d5b6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="9c064a73-c423-5d08-9700-ac8c516c2dfd" />
+					<attribute id="VisualResource" type="guid" value="e025d58b-823a-5890-90ab-12047d66b41f" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="04d4002e-616c-5047-a15c-384978d53a65" />
+					<attribute id="VisualResource" type="guid" value="c8139b8b-fd6a-5b42-9748-88bd9ef308d7" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="b1a69758-d35e-56dd-bec3-5a73283ba9bb" />
+					<attribute id="VisualResource" type="guid" value="7f44f418-afc2-5512-ae29-a9d695b770e0" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="4d5ca812-10be-534f-8fb2-802a16f85fea" />
+					<attribute id="VisualResource" type="guid" value="28f027a3-fce0-5a8b-8561-ceb1f18af5c6" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="e3b535a9-504d-5093-bc0c-4f6b799c8fe9" />
+					<attribute id="VisualResource" type="guid" value="2429d06c-b9df-5f48-852b-11d01c71dcde" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h0581005dg708dg5e69g8fe8g732e97170bf4" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="c0050564-44be-5627-88ea-9bac37001500" />
+					<attribute id="VisualResource" type="guid" value="43a1935b-8fac-5361-8f5b-705991292c5a" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="c4a506f7-d31d-5086-aace-1625976b689b" />
+					<attribute id="VisualResource" type="guid" value="ad75eabf-12c3-5931-9b9b-ee35feab3cd0" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="68738bf5-d437-50d2-876d-35d6b3ca5ec4" />
+					<attribute id="VisualResource" type="guid" value="0a55cdf8-0d6a-5ce3-b702-36c4df5f9374" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="7395386d-b754-53f7-a6ed-69f44d835188" />
+					<attribute id="VisualResource" type="guid" value="6f09e770-9be2-5dbd-808b-5b3de586e03a" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="9b360cb7-c4be-5b85-b8d7-9cf4f91b2632" />
+					<attribute id="VisualResource" type="guid" value="79072f62-14f0-51bb-9a0c-44fb1013873a" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="53751c42-7ca1-5996-b89a-a953492c91e1" />
+					<attribute id="VisualResource" type="guid" value="4bf1452e-4f55-547e-b417-a02c5b5b18aa" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="69a1139d-5bff-5d09-9e3f-fae2761d8b24" />
+					<attribute id="VisualResource" type="guid" value="12f30def-7998-5281-bd2e-9c68620df956" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="2e63df2c-2271-5d91-bce0-504521e1c672" />
+					<attribute id="VisualResource" type="guid" value="1627c97b-2763-5b68-a450-89600d79caeb" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h0581005dg708dg5e69g8fe8g732e97170bf4" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="8f4dc0a0-0a48-5418-9bc3-82e13836281a" />
+					<attribute id="VisualResource" type="guid" value="e17434d8-bd15-558e-95d6-2d09ce18f638" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="3140bb26-a4ae-585e-8336-21b61c587051" />
+					<attribute id="VisualResource" type="guid" value="08702428-b236-576f-adce-6d7949ae77a7" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hecd129ecgb8a6g5294gabb4g8fde0682456e" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="fc50a88d-0696-5732-8768-fa1f6a6700f3" />
+					<attribute id="VisualResource" type="guid" value="97bc9b6d-b169-565f-ba60-172ff5ad1613" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h550c432ag39d3g5fd0ga7ffgc91802e328d8" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="11846ef8-1b0e-578e-8fca-07b88d317b59" />
+					<attribute id="VisualResource" type="guid" value="a2fb1d20-4ad3-593e-b1b3-a6bde85a88b0" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcef91d0fg4fb7g562aga401gd0400d0f96a2" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="9db996c7-3602-5ba1-b3c2-21fec15062c2" />
+					<attribute id="VisualResource" type="guid" value="3c87cccd-8b21-57fe-9426-0d38f518ea3d" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h0581005dg708dg5e69g8fe8g732e97170bf4" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="6edbe0aa-92ae-59b4-9f69-a86d8112f69e" />
+					<attribute id="VisualResource" type="guid" value="4a5375a6-dba1-5557-af6a-d69ddc710b46" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8ecfbc28ge0b9g5911g8ae0ga160b3cbc718" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="a245af90-b719-56c9-9beb-c44ba08937fe" />
+					<attribute id="VisualResource" type="guid" value="8c68e71c-2a64-5695-b25d-1672aaeb0b4d" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+        <node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="1" />
+					<attribute id="BodyType" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hd4f04d1df9c2ef4a70f8536f9013cd3ac073" version="1" />
+					<attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+					<attribute id="SlotName" type="FixedString" value="Private Parts" />
+					<attribute id="UUID" type="guid" value="bb920a89-a1ac-46eb-8d2e-4aee8a1d60ff" />
+					<attribute id="VisualResource" type="guid" value="6513f718-7b57-4120-b1e8-5c0ed0212104" />
+					<children>
+						<node id="Tags">
+							<attribute id="Object" type="guid" value="d27831df-2891-42e4-b615-ae555404918b" />
+						</node>
+					</children>
+				</node>
+      </children>
+    </node>
+  </region>
+</save>
